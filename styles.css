@@ -1,0 +1,7 @@
+body{font-family:Arial;margin:0;padding:0}
+header{display:flex;justify-content:space-between;padding:10px 20px;background:#eee}
+.products{display:flex;gap:20px;padding:20px;flex-wrap:wrap}
+.product{border:1px solid #ccc;padding:10px;width:200px;border-radius:6px}
+.cart{cursor:pointer;font-size:24px}
+.modal{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.5);display:none;justify-content:center;align-items:center}
+.modal-content{background:white;padding:20px;border-radius:8px}
